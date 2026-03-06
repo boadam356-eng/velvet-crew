@@ -4,3 +4,4 @@
 - 2026-03-05: fix mint logic edge case
 - 2026-03-05: add frontend skeleton
 - 2026-03-06: reduce contract size
+- 2026-03-06: add opensea metadata fields
