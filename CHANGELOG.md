@@ -8,3 +8,4 @@
 - 2026-03-07: add frontend skeleton
 - 2026-03-07: bump dependency versions
 - 2026-03-07: add opensea metadata fields
+- 2026-03-09: update license headers
