@@ -9,3 +9,4 @@
 - 2026-03-07: bump dependency versions
 - 2026-03-07: add opensea metadata fields
 - 2026-03-09: update license headers
+- 2026-03-11: refactor contract for gas efficiency
