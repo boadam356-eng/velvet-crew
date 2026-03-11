@@ -11,3 +11,4 @@
 - 2026-03-09: update license headers
 - 2026-03-11: refactor contract for gas efficiency
 - 2026-03-11: bump dependency versions
+- 2026-03-11: add batch mint support
